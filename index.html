@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- AOS ANIMATION -->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +49,9 @@
             <button class="HeroBtn">Shop Now</button>
          </div>
          <!-- Image content -->
-          <div class="HeroImage">
+          <div data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500" class="HeroImage">
             <img id="furImg" src="./media/Modern Designed Tan Leather Living Room.png" alt="No Image">
           </div>
      </section>
@@ -115,7 +120,7 @@
              </div>
           </div>
          <!-- Subscribe -->
-          <div class="Sub">
+          <div data-aos="zoom-out-down" class="Sub">
             <h3 class="SubHead">JOIN OUR MAIL LIST</h3>
             <div class="SubBox">
                <input class="SubType" type="text" placeholder="Email">
@@ -130,4 +135,9 @@
        </footer>
    
 </body>
+   <!-- AOS ANIMATION SCRIPT CDN -->
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   <script>
+      AOS.init();
+   </script>
 </html>
